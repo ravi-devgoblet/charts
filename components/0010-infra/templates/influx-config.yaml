@@ -76,7 +76,6 @@ data:
       https-private-key = "{{ .Values.config.http.https_private_key }}"
       max-row-limit = {{ .Values.config.http.max_row_limit | int64 }}
       max-connection-limit = {{ .Values.config.http.max_connection_limit | int64 }}
-      shared-secret = "{{ .Values.config.http.shared_secret }}"
       realm = "{{ .Values.config.http.realm }}"
       unix-socket-enabled = {{ .Values.config.http.unix_socket_enabled }}
       bind-socket = "{{ .Values.config.http.bind_socket }}"
